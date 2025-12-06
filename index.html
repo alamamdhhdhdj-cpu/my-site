@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой Лёгкий Сайт</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            text-align: center;
+            padding: 80px 20px;
+            background: linear-gradient(135deg, #4a90e2, #357abd);
+            color: white;
+        }
+
+        header h1 {
+            font-size: 44px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #fff;
+            color: #357abd;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #eaeaea;
+        }
+
+        .section {
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .section h2 {
+            margin-bottom: 15px;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .product {
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+            text-align: center;
+            padding-bottom: 15px;
+        }
+
+        .product img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .product h3 {
+            margin: 10px 0 5px;
+        }
+
+        .product p {
+            margin: 0 10px 10px;
+            font-size: 14px;
+        }
+
+        .price {
+            font-size: 18px;
+            font-weight: bold;
+            color: #357abd;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            background: #357abd;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Магазин Продукции</h1>
+    <p>Лучшие товары по выгодным ценам</p>
+    <a href="#products" class="btn">К товарам</a>
+</header>
+
+<section id="about" class="section">
+    <h2>О нас</h2>
+    <p>
+        Мы предлагаем качественную продукцию по доступным ценам. 
+        В нашем магазине вы найдёте всё необходимое — от аксессуаров 
+        до стильных товаров для дома.
+    </p>
+</section>
+
+<section id="products" class="section">
+    <h2>Наши товары</h2>
+
+    <div class="products">
+
+     
+        <div class="product">
+            <img src="data:image/jpeg;base64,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" alt="">
+            <h3>Часы Classic</h3>
+            <p>Стильные и лёгкие часы для ежедневного ношения.</p>
+            <div class="price">2500 ₽</div>
+        </div>
+
+        <div class="product">
+            <img src="data:image/jpeg;base64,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" alt="">
+            <h3>Наушники Lite</h3>
+            <p>Комфортные беспроводные наушники с чистым звуком.</p>
+            <div class="price">3200 ₽</div>
+        </div>
+
+      
+        <div class="product">
+            <img src="data:image/jpeg;base64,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" alt="">
+            <h3>Рюкзак Urban</h3>
+            <p>Прочный городской рюкзак для учёбы и путешествий.</p>
+            <div class="price">4500 ₽</div>
+        </div>
+
+       
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=60" alt="">
+            <h3>Фотоаппарат MiniCam</h3>
+            <p>Компактная камера для ярких моментов.</p>
+            <div class="price">5600 ₽</div>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section">
+    <h2>Контакты</h2>
+    <p>Email: akylai@gmail.com</p>
+    <p>Телефон: +996702556028</p>
+</section>
+
+<footer>
+    © 2025. Магазин Продукции — Все права защищены.
+</footer>
+
+</body>
+</html>>
